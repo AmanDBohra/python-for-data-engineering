@@ -50,7 +50,7 @@ The computer is a juicer: fruit in, squeeze, juice out. It never guesses — you
 
 # PART A — THINK · STORE · ACT (fundamentals, as memory cards)
 
-Every card: **WHAT · WHY · PICTURE · TINY CODE · MEMORY · WATCH OUT.**
+Each card draws on this shape — **WHAT · WHY · PICTURE · TINY CODE · MEMORY · WATCH OUT** — condensed to what matters most for that concept.
 
 ### 🟦 VARIABLE
 ```

@@ -94,8 +94,8 @@ def calculate_total(price, quantity): return price * quantity
 ```python
 try: amount = float(row["amount"])
 except ValueError: amount=None; log.warning("Bad amount: %s", row)
-else: log.info("Parsed %s", amount)
-finally: pass
+else: log.info("Parsed %s", amount)   # runs only if no exception
+finally: pass                         # always runs — put cleanup here (close files, release locks)
 ```
 **Common types:** ValueError, TypeError, KeyError, IndexError, FileNotFoundError, ZeroDivisionError, ImportError. Skill > memory: **read the error.**
 
