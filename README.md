@@ -28,7 +28,22 @@ Most courses teach features; you finish able to *define* things but freeze on a 
 3. Grade yourself strictly against the readiness scorecard at the end.
 4. Come back and drill the interview bank out loud.
 
+## More in this series
+
+- [Databricks Mastery](https://github.com/AmanDBohra/databricks-mastery)
+- [Power BI Mastery](https://github.com/AmanDBohra/powerbi-mastery)
+- [Data Storytelling & KPI Design](https://github.com/AmanDBohra/data-storytelling-kpi)
+- [Project Leadership](https://github.com/AmanDBohra/project-leadership)
+- [Free certification study guides](https://amandbohra.github.io/portfolio/guides/index.html)
+
+If this helped you, a ⭐ makes it easier for other learners to find.
+
+## About the author
+
+**Aman Bohra** is a senior analytics and BI professional with 9+ years across Qlik, Power BI, Databricks and SQL.
+
+[Portfolio](https://amandbohra.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/aman-bohra) · [More repositories](https://github.com/AmanDBohra?tab=repositories)
+
 ## License
 
 MIT — see [LICENSE](LICENSE). Built as a personal learning resource.
-
